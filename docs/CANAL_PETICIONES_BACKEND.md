@@ -64,3 +64,13 @@ Copia y pega este bloque al final de la sección **3. Peticiones Activas**:
 * **Resolución Backend:**
   * *Decisión:* APROBADO Y CERTIFICADO.
   * *Contrato oficial:* Se encuentra publicado y versionado en la especificación `NOD_HOME_RESPUESTA_FEEDBACK_Y_CONTRATO_MOBILE.md`. Mobile nunca debe incluir secretos ni `x-api-key` en los binarios APK/AAB/IPA.
+
+### REQ-2026-002: Documentación de APIs de Pet Dating y Control Dinámico de Servicios (Feature Toggles)
+* **Fecha:** 2026-11-26
+* **Módulo:** NOD Cliente / Dating de Perros & Admin Catálogo
+* **Prioridad:** P1 - Alta
+* **Estado:** IMPLEMENTADO Y DOCUMENTADO
+* **Descripción:**
+  Revisión integral de endpoints de citas de perros (perfil social, fotos con foto principal obligatoria, algoritmo de compatibilidad, swipes, chat de matches) y diseño de la arquitectura para que el Administrador pueda encender/apagar servicios y familias dinámicamente desde el panel Admin, ocultándolos automáticamente en la app móvil sin recompilar.
+* **Documentación Oficial:**
+  Consulte [](./ESPECIFICACION_DATING_Y_CONTROL_SERVICIOS.md).
